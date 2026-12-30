@@ -3,7 +3,7 @@ class Solution {
         Arrays.sort(nums);
         List<List<Integer>> res = new ArrayList<>();
         for (int k = 0; k < nums.length; k++) {
-            //if (nums[k] > 0) break;
+            if (nums[k] > 0) break;
             if (k > 0 && nums[k] == nums[k - 1]) {
                 continue;
             }
